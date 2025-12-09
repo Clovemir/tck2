@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/api/twitch/status/route": "app/api/twitch/status/route.js"
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tck10.com/sitemap.xml
+
